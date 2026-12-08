@@ -1,3 +1,5 @@
+<img width="1701" height="698" alt="image" src="https://github.com/user-attachments/assets/5cef8cde-7f5f-44b4-b158-cfb78b65aa5d" />
+
 # 🛍️ Vrinda Store — Annual Sales Data Analysis Dashboard (2022)
 
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
